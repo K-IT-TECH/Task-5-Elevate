@@ -1,0 +1,14 @@
+:root { --bg:#f5f7fb; --ink:#14213d; --line:#3a5bd9; --dot:#e6a100; }
+:root.dark { --bg:#14213d; --ink:#eef2ff; --line:#8fa6ff; --dot:#ffc43d; }
+* { box-sizing: border-box; }
+body { margin:0 auto; max-width:42rem; padding:3rem 1.25rem; background:var(--bg); color:var(--ink); font:1.05rem/1.6 system-ui, sans-serif; }
+h1 { font-size:clamp(2.5rem,10vw,4.5rem); line-height:1.05; margin:0; }
+h2 { margin-top:3rem; }
+a { color:var(--line); }
+button { font:inherit; padding:.5rem 1rem; border:2px solid var(--line); background:none; color:var(--ink); border-radius:6px; cursor:pointer; }
+.log { list-style:none; margin:0; padding:0; }
+.log li { position:relative; padding:0 0 1.5rem 2rem; border-left:3px solid var(--line); margin-left:.5rem; }
+.log li::before { content:""; position:absolute; left:-9px; top:.4rem; width:15px; height:15px; border-radius:50%; background:var(--dot); }
+.log li:last-child { border-color:transparent; }
+.log span { display:block; }
+footer { margin-top:4rem; font-size:.9rem; }
